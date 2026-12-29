@@ -6,4 +6,5 @@ dependencies = [
     "alembic>=1.20.1",
     "fastapi[standard]>=0.169.1",
     "psycopg[binary]>=3.3.11",
+    "pwdlib[argon2]>=0.4.2",
 ]
