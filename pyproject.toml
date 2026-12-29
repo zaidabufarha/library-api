@@ -7,4 +7,5 @@ dependencies = [
     "fastapi[standard]>=0.169.1",
     "psycopg[binary]>=3.3.11",
     "pwdlib[argon2]>=0.4.2",
+    "pyjwt>=2.15.1",
 ]
